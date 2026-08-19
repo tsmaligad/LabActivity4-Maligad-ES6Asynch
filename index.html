@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Explorer | ES6+ Async Activity</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-content">
+            <p class="eyebrow">LAB ACTIVITY 4</p>
+            <h1>Post Explorer</h1>
+            <p class="subtitle">
+                Exploring JSONPlaceholder posts using ES6+ and asynchronous JavaScript
+            </p>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Statistics -->
+        <section class="stats-section">
+
+            <div class="stat-card">
+                <span>Total Posts</span>
+                <h2 id="totalPosts">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>Displayed Posts</span>
+                <h2 id="displayedPosts">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>Unique Users</span>
+                <h2 id="uniqueUsers">0</h2>
+            </div>
+
+        </section>
+
+        <!-- Controls -->
+        <section class="controls">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search by post title..."
+            >
+
+            <select id="userFilter">
+                <option value="all">All Users</option>
+            </select>
+
+            <select id="sortPosts">
+                <option value="default">Default Order</option>
+                <option value="titleAZ">Title A–Z</option>
+                <option value="titleZA">Title Z–A</option>
+                <option value="idAscending">ID: Lowest First</option>
+                <option value="idDescending">ID: Highest First</option>
+            </select>
+
+            <button id="refreshBtn">
+                Refresh Posts
+            </button>
+
+        </section>
+
+        <!-- Status Message -->
+        <p id="statusMessage" class="status-message">
+            Loading posts...
+        </p>
+
+        <!-- Posts -->
+        <section id="postsContainer" class="posts-container">
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            Data provided by
+            <strong>JSONPlaceholder API</strong>
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
